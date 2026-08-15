@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>เที่ยวไทย 4 ภาค | Travel Thailand</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Sarabun:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        🇹🇭 เที่ยวไทย<span>4ภาค</span>
+    </div>
+
+    <div class="nav-links">
+
+        <a href="#home">หน้าแรก</a>
+
+        <a href="#regions">4 ภาค</a>
+
+        <a href="#provinces">จังหวัด</a>
+
+        <a href="#about">เกี่ยวกับ</a>
+
+    </div>
+
+    <button id="darkBtn">
+        🌙
+    </button>
+
+</nav>
+
+
+
+<!-- ================= HERO ================= -->
+
+<header id="home" class="hero">
+
+    <div class="hero-content">
+
+        <div class="hero-tag">
+            🇹🇭 AMAZING THAILAND
+        </div>
+
+        <h1>
+            เที่ยวไทย
+            <span>4 ภาค</span>
+        </h1>
+
+        <p>
+            จากภูเขาทางภาคเหนือ
+            สู่ดินแดนอีสาน
+            ผ่านเมืองประวัติศาสตร์ภาคกลาง
+            จนถึงทะเลสวยแห่งภาคใต้
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#regions"
+               class="btn orange">
+                🗺️ สำรวจประเทศไทย
+            </a>
+
+            <a href="#provinces"
+               class="btn white">
+                📍 ดูจังหวัด
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<!-- ================= INTRO ================= -->
+
+<section class="intro">
+
+    <div>
+
+        <span class="small-title">
+            DISCOVER THAILAND
+        </span>
+
+        <h2>
+            ประเทศไทยมีอะไรให้ค้นหา
+        </h2>
+
+        <p>
+            ประเทศไทยเป็นประเทศที่มีความหลากหลาย
+            ทั้งธรรมชาติ ประวัติศาสตร์ วัฒนธรรม
+            อาหาร และวิถีชีวิต
+        </p>
+
+    </div>
+
+
+    <div class="intro-box">
+
+        <div>
+            <strong>4</strong>
+            <span>ภูมิภาค</span>
+        </div>
+
+        <div>
+            <strong>8</strong>
+            <span>จังหวัดแนะนำ</span>
+        </div>
+
+        <div>
+            <strong>64+</strong>
+            <span>สถานที่ท่องเที่ยว</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= REGIONS ================= -->
+
+<section id="regions"
+         class="section">
+
+    <div class="section-heading">
+
+        <span>
+            EXPLORE REGIONS
+        </span>
+
+        <h2>
+            เลือกภาคที่อยากเที่ยว
+        </h2>
+
+        <p>
+            แต่ละภูมิภาคมีเอกลักษณ์
+            และประสบการณ์ที่แตกต่างกัน
+        </p>
+
+    </div>
+
+
+    <div class="region-grid">
+
+
+        <button class="region-btn"
+                onclick="filterRegion('เหนือ')">
+
+            <img src="https://th.bing.com/th/id/R.e109f0b3722b15ec491c9b94ad662674?rik=8tPCcxnzDs2W9g&pid=ImgRaw&r=0">
+
+            <div>
+                <b>🏔️ ภาคเหนือ</b>
+                <small>ภูเขา • หมอก • ล้านนา</small>
+            </div>
+
+        </button>
+
+
+        <button class="region-btn"
+                onclick="filterRegion('อีสาน')">
+
+            <img src="https://tse2.mm.bing.net/th/id/OIP.cxpRXGdwVu-qmtK2jDuwoAHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+
+            <div>
+                <b>🌾 ภาคอีสาน</b>
+                <small>วัฒนธรรม • อาหาร • ประวัติศาสตร์</small>
+            </div>
+
+        </button>
+
+
+        <button class="region-btn"
+                onclick="filterRegion('กลาง')">
+
+            <img src="https://tse1.mm.bing.net/th/id/OIP.mq9a-0L-R_1AIWK5CdgUkwHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+
+            <div>
+                <b>🏛️ ภาคกลาง</b>
+                <small>เมืองหลวง • วัด • ประวัติศาสตร์</small>
+            </div>
+
+        </button>
+
+
+        <button class="region-btn"
+                onclick="filterRegion('ใต้')">
+
+            <img src="https://img.pptvhd36.com/thumbor/2023/05/05/acd6886.jpg">
+
+            <div>
+                <b>🏝️ ภาคใต้</b>
+                <small>ทะเล • เกาะ • ชายหาด</small>
+            </div>
+
+        </button>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= PROVINCES ================= -->
+
+<section id="provinces"
+         class="section province-section">
+
+    <div class="section-heading">
+
+        <span>
+            TRAVEL DESTINATIONS
+        </span>
+
+        <h2>
+            จังหวัดน่าเที่ยว
+        </h2>
+
+        <p>
+            เลือกจังหวัดเพื่อดูข้อมูล
+            ประวัติ สถานที่ท่องเที่ยว
+            อาหาร และวิธีเดินทาง
+        </p>
+
+    </div>
+
+
+    <!-- SEARCH -->
+
+    <div class="search-area">
+
+        <input id="search"
+               type="text"
+               placeholder="🔎 ค้นหาจังหวัด เช่น เชียงใหม่ ภูเก็ต อยุธยา">
+
+        <button onclick="searchProvince()">
+            ค้นหา
+        </button>
+
+    </div>
+
+
+    <!-- FILTER -->
+
+    <div class="filters">
+
+        <button onclick="filterRegion('ทั้งหมด')">
+            ทั้งหมด
+        </button>
+
+        <button onclick="filterRegion('เหนือ')">
+            🏔️ เหนือ
+        </button>
+
+        <button onclick="filterRegion('อีสาน')">
+            🌾 อีสาน
+        </button>
+
+        <button onclick="filterRegion('กลาง')">
+            🏛️ กลาง
+        </button>
+
+        <button onclick="filterRegion('ใต้')">
+            🏝️ ใต้
+        </button>
+
+    </div>
+
+
+    <div id="provinceGrid"
+         class="province-grid">
+    </div>
+
+</section>
+
+
+
+<!-- ================= DETAIL ================= -->
+
+<section id="detail"
+         class="detail-section">
+
+    <div id="detailContent">
+    </div>
+
+</section>
+
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about"
+         class="about">
+
+    <div class="section-heading">
+
+        <span>
+            ABOUT THIS WEBSITE
+        </span>
+
+        <h2>
+            เที่ยวไทย 4 ภาค
+        </h2>
+
+        <p>
+            เว็บไซต์นี้จัดทำขึ้นเพื่อรวบรวม
+            ข้อมูลการท่องเที่ยวประเทศไทย
+            ในรูปแบบที่เข้าใจง่ายและสวยงาม
+        </p>
+        
+        </p>
+            ผู้จัดทำ
+        </p>
+
+        </p>
+            นาย ธนวิชญ์ ม่วงเพชร เลขที่3
+        </p>
+
+        </p>
+            นาย อิงคยุทธ ทองดีพันธุ์ เลขที่5
+        </p>
+
+        </p>
+            นาย ศิลป์ศรุฒ ท่าหลวง เลขที่14  
+        </p> 
+
+        </p>
+            นาย ญาณภัทร เกิดโภคา เลขที่15
+        </p>  
+
+        </p>
+            นาย พัชรพล คงจัด เลขที่16
+        </p> 
+
+        </p>
+            นาย พีรพัฒน์ มหรรณพ เลขที่20
+        </p>   
+
+        </p>
+            นาย พัสกร ไพโรจน์ธนากร เลขที่21
+        </p>
+
+    </div>
+
+
+    <div class="about-grid">
+
+        <div>
+            📖
+            <h3>ประวัติศาสตร์</h3>
+            <p>
+                เรียนรู้เรื่องราวความเป็นมา
+                ของแต่ละจังหวัด
+            </p>
+        </div>
+
+        <div>
+            🏞️
+            <h3>สถานที่ท่องเที่ยว</h3>
+            <p>
+                รวมสถานที่น่าสนใจ
+                ของแต่ละจังหวัด
+            </p>
+        </div>
+
+        <div>
+            🍜
+            <h3>อาหาร</h3>
+            <p>
+                ทำความรู้จักอาหาร
+                และของขึ้นชื่อท้องถิ่น
+            </p>
+        </div>
+
+        <div>
+            🚗
+            <h3>การเดินทาง</h3>
+            <p>
+                ข้อมูลเบื้องต้นสำหรับ
+                วางแผนการเดินทาง
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-main">
+
+        <div>
+
+            <h2>
+                🇹🇭 เที่ยวไทย 4 ภาค
+            </h2>
+
+            <p>
+                Discover Thailand
+                from North to South.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                เมนู
+            </h3>
+
+            <a href="#home">หน้าแรก</a>
+
+            <a href="#regions">4 ภาค</a>
+
+            <a href="#provinces">จังหวัด</a>
+
+            <a href="#about">เกี่ยวกับ</a>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                จังหวัดในเว็บไซต์
+            </h3>
+
+            <p>
+                เชียงใหม่ • เชียงราย
+            </p>
+
+            <p>
+                ขอนแก่น • อุดรธานี
+            </p>
+
+            <p>
+                กรุงเทพฯ • อยุธยา
+            </p>
+
+            <p>
+                ภูเก็ต • กระบี่
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 เที่ยวไทย 4 ภาค
+        | Educational Project 🇹🇭
+
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
